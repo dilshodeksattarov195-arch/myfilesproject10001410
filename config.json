@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingsarse",
+        "uuid": 13940670,
+        "checksum": "xwbll"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
